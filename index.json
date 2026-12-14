@@ -226,6 +226,20 @@
       "maintainer": "anujja"
     },
     {
+      "path": "rules/com.google.android.youtube/comment-likes.json",
+      "title": "YouTube — likes on your comments",
+      "description": "Blocks YouTube's \"3 likes on your comment\" / \"1 like on your reply\" notifications, including abbreviated counts like \"1.2K likes\". Replies to your comments, mentions and every other YouTube notification are unaffected.",
+      "packages": [
+        "com.google.android.youtube"
+      ],
+      "ruleCount": 1,
+      "ruleTypes": [
+        "DENYLIST"
+      ],
+      "locale": "en",
+      "maintainer": "eth0fox"
+    },
+    {
       "path": "rules/com.google.android.youtube/engagement.json",
       "title": "YouTube — engagement bait",
       "description": "Blocks engagement-bait notifications (\"new video\", \"trending\", \"recommended\", \"shorts you may like\") from YouTube. Direct messages and account alerts are unaffected.",

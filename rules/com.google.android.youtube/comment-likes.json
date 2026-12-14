@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "locale": "en",
+  "title": "YouTube — likes on your comments",
+  "description": "Blocks YouTube's \"3 likes on your comment\" / \"1 like on your reply\" notifications, including abbreviated counts like \"1.2K likes\". Replies to your comments, mentions and every other YouTube notification are unaffected.",
+  "maintainer": "eth0fox",
+  "rules": [
+    {
+      "appName": "YouTube",
+      "packageName": "com.google.android.youtube",
+      "titleFilter": ".*[0-9.Kk]+ likes? on your (comment|reply).*",
+      "titleMatchType": "REGEX",
+      "ruleType": "DENYLIST",
+      "isEnabled": true
+    }
+  ]
+}
